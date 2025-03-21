@@ -12,7 +12,7 @@ O sistema tem a finalidade de melhorar o acesso a informação para discentes do
 
 Administrar de maneira fácil a gestão de informações para calouros e veteranos do curso de Tsi, eventos da comunidade de Tsi, guardando as fotos de registro do evento, gerenciamento para divulgações de vagas para estagio ou emprego na área e cursos de extensão.
 
-# 2 Perfil dos usuários
+# 2.Perfil dos usuários
 ### 2.1 Discentes(Calouros e Veteranos)
 | Representantes | Discentes |
 | --- | --- |

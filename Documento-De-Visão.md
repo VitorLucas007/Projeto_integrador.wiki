@@ -31,8 +31,8 @@ Administrar de maneira fácil a gestão de informações para calouros e veteran
 | Critérios de sucesso | Uma forma melhor de divulgar vagas e cursos para alunos |
 | Comentário Problemas | - |
 
-# 4.Visão geral do produto
-## 4.1 Perspectiva do Produto
+# 3.Visão geral do produto
+## 3.1 Perspectiva do Produto
 O sistema vai oferecer uma maneira eficiente de gerenciar informações para discentes do curso, permitira que professores façam uma melhor divulgação dos seus cursos de extensão, eventos da comunidade de Tsi e compartilhamento de vagas para os alunos.
 
 

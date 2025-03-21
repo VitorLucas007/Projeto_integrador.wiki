@@ -1,4 +1,6 @@
-# Trabalho da Disciplina Projeto Integrador 1 e 2
+# Sistema ainda sem nome
+
+O Projeto é running example da disciplina de Projeto Integrador 1 e 2.
 
 # Equipe do Projeto
 

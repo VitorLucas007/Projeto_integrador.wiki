@@ -16,7 +16,8 @@ O Projeto é running example da disciplina de Projeto Integrador 1 e 2.
 
 # Prazo para entregar
 
-Estruturação da documentação final do projeto: 06.06
-Ajustes finais no projeto e preparação da apresentação: 13.06
-Apresentação do projeto e considerações finais: 20.06
-Entrega Final do Projeto e Encerramento da Disciplina: 27.06
+* Estruturação da documentação final do projeto: 06.06
+* Ajustes finais no projeto e preparação da apresentação: 13.06
+* Apresentação do projeto e considerações finais: 20.06
+* Entrega Final do Projeto e Encerramento da Disciplina: 27.06
+

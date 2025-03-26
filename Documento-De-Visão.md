@@ -52,7 +52,7 @@ A forma como se tem informações sobre o curso de Tsi, deve ser de mais fácil 
 ## 3.1 Resumo do Usuário 
 | Nome | Descrição |
 | ---- | ---- |
-| Alunos || Utilizaram o software para visualizar informações sobre o curso, se inscreverem em cursos de extensão e eventos, visualizar vagas de estágios, empregos divulgadas por professores e serem notificados sobre os eventos e cursos de extensão |
+| Alunos | Utilizaram o software para visualizar informações sobre o curso, se inscreverem em cursos de extensão e eventos, visualizar vagas de estágios, empregos divulgadas por professores e serem notificados sobre os eventos e cursos de extensão |
 | Professores | Utilizaram o software para divulgar cursos de extensões, eventos para a comunidade de Tsi e divulgação de estágios e empregos para alunos |
 
 ## 3.2 Ambiente do usuário 

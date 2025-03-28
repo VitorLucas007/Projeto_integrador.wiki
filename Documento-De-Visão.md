@@ -84,7 +84,7 @@ O sistema vai oferecer uma maneira eficiente de gerenciar informações para dis
 ## 4.2 Resumo das capacidades
 | Beneficio para os alunos | Recurso de suporte |
 | ---- | ---- |
-| Possuir o fácil acesso a informações | |
+| Possuir o fácil acesso a informações | Ter um dispositivo com acesso a internet para logar com seu email institucional |
 
 | Beneficio para professores | Recurso de suporte |
 | ---- | ---- |

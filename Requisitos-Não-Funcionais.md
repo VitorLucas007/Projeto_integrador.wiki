@@ -1,6 +1,6 @@
 ## 1 - Objetivos Gerais:
-### 1.1 - Esse documento lista os requisitos não funcionais que o sistema deve atender em relação ao seu funcionamento.
-### 1.2 - O documento esta organizado em tópicos, esses tópicos são funcionalidades que o sistema irá implementar. Cada tópico será analisado tendo em vista esses três critérios: Restrição, Padrão de Qualidade e Critério Técnico.
+1.1 - Esse documento lista os requisitos não funcionais que o sistema deve atender em relação ao seu funcionamento.
+1.2 - O documento esta organizado em tópicos, esses tópicos são funcionalidades que o sistema irá implementar. Cada tópico será analisado tendo em vista esses três critérios: Restrição, Padrão de Qualidade e Critério Técnico.
 
 ## 2 - Escopo:
 Tendo em vista o escopo do projeto, o mesmo deve atender aos seguintes requisitos:

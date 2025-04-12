@@ -92,6 +92,8 @@ O sistema vai oferecer uma maneira eficiente de gerenciar informações para dis
 
 # 5.Recursos do Produto
 
+## Requisitos Funcionais 
+
 ## 5.1 Gestão do software 
 O produto fornecerá um ambiente com algumas funções para facilitar o acesso a informação aos discentes do cursos de Tecnologia em Sistemas para Internet da Universidade Estadual do Piauí 
 
@@ -105,5 +107,18 @@ O aluno poderá consultar informações sobre os cursos de extensão disponívei
 O aluno poderá consultar informações de vagas para estagio ou emprego disponibilizadas por professores 
 
 ## 5.5 Manter vagas de estagio/emprego
-O sistema manter as informações das vagas de emprego e estagio 
+O sistema deve manter as informações das vagas de emprego e estagio 
+
+## 5.6 Manter cursos de extensão
+O sistema deve manter as informações dos cursos de extensão  disponíveis e que já finalizaram 
+
+## 5.7 Cadastrar curso de extensão
+O sistema deve permitir que professores cadastrem novos cursos de extensão, informando dados como nome do curso, descrição, carga horária, data de início, e data de término
+
+## 5.8 Cadastrar vagas estagio/emprego
+O sistema deve permitir que professores cadastrem vagas de estagio ou emprego, informando dados sobre a vaga como descrição, e-mail para 
+
+## Requisitos não funcionais
+
+
 

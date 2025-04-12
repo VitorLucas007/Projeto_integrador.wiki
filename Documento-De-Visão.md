@@ -92,3 +92,18 @@ O sistema vai oferecer uma maneira eficiente de gerenciar informações para dis
 
 # 5.Recursos do Produto
 
+## 5.1 Gestão do software 
+O produto fornecerá um ambiente com algumas funções para facilitar o acesso a informação aos discentes do cursos de Tecnologia em Sistemas para Internet da Universidade Estadual do Piauí 
+
+## 5.2 Consultar informações sobre o curso
+O aluno poderá consultar informações sobre o curso ao qual se matriculou 
+
+## 5.3 Consultar cursos de extensão
+O aluno poderá consultar informações sobre os cursos de extensão disponíveis 
+
+## 5.4 Consultar vagas de estagio/emprego 
+O aluno poderá consultar informações de vagas para estagio ou emprego disponibilizadas por professores 
+
+## 5.5 Manter vagas de estagio/emprego
+O sistema manter as informações das vagas de emprego e estagio 
+

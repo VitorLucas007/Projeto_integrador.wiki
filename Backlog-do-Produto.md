@@ -15,7 +15,7 @@
 | Identificador | Historia | Pontuação | 
 | ----- | ----- | ------ |
 | US07 | Eu como Professor desejo visualizar informações do curso | 0 |
-| US08 | Eu como Professor desejo visualizar eventos disponíveis |
+| US08 | Eu como Professor desejo visualizar eventos disponíveis | 0 |
 | US09 | Eu como Professor desejo cadastrar vagas de estagio/emprego | 0 |
 | US10 | Eu como Professor desejo cadastrar cursos de extensão | 0 |
 

@@ -12,7 +12,7 @@ O Projeto é running example da disciplina de Projeto Integrador 1 e 2.
 | Guilherme | - | guilhrmriber@gmail.com | [Pytuna](https://github.com/Pytuna) |
 | Marcio | - | - | - |
 | João Vitor | - | - | [JVictorFreitasM](https://github.com/JVictorFreitasM) |
-| Gilvan | - | ggfilho01@gmail.com | gsgfilho04 |
+| Gilvan | - | ggfilho01@gmail.com |[ gsgfilho04](https://github.com/gsgfilho04) |
 
 # Prazo para entregar
 

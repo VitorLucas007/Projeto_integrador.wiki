@@ -68,7 +68,9 @@ O Professor poderá cadastrar vagas de estágios ou empregos para os alunos do c
 
 ### Historia do Usuário (Aluno)
 
-## Versão 03 - Implementação da função de pesquisa
+## Versão 04 - Implementação da função de pesquisa
+
+> Data de Inicio xx-xx-2025 Data de Fim xx-xx-2025
 
 * US07 fazer pesquisa de tópicos 
 

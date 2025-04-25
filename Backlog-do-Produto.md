@@ -19,6 +19,7 @@
 | US09 | Eu como Professor desejo visualizar eventos disponíveis | 0 |
 | US10 | Eu como Professor desejo cadastrar vagas de estagio/emprego | 0 |
 | US11 | Eu como Professor desejo cadastrar cursos de extensão | 0 |
+| US12 | Eu como Professor desejo fazer login no sistema | 0 |
 
 # Planejamento das versões
 
@@ -76,6 +77,17 @@ O Professor poderá cadastrar vagas de estágios ou empregos para os alunos do c
 
 ### Valor Agregado
 Aluno poderá fazer pesquisas de tópicos disponíveis no site, facilitando um pouco a busca sobre algum tópico especifico 
+
+### Historia do Usuário (Professor)
+
+## Versão 05 - Implementação de Login para Professor
+
+> Data de Inicio xx-xx-2025 Data de Fim xx-xx-2025
+
+* US012 fazer pesquisa de tópicos 
+
+### Valor Agregado
+O Professor poderá fazer login no sistema
 
 # Protótipo da aplicação 
 -- Vai conter um link para o projeto Figma da aplicação, ainda será desenvolvido.

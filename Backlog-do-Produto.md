@@ -84,7 +84,7 @@ Aluno poderá fazer pesquisas de tópicos disponíveis no site, facilitando um p
 
 > Data de Inicio xx-xx-2025 Data de Fim xx-xx-2025
 
-* US012 fazer pesquisa de tópicos 
+* US012 fazer login no sistema
 
 ### Valor Agregado
 O Professor poderá fazer login no sistema

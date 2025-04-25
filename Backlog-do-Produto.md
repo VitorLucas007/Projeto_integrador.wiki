@@ -10,7 +10,7 @@
 | US04 | Eu como Aluno desejo visualizar cursos de extensão disponíveis | 0 | 
 | US05 | Eu como Aluno desejo me cadastrar nos eventos | 0 |
 | US06 | Eu como Aluno desejo me cadastrar nos cursos de extensão | 0 |
-| US07 | Eu como aluno desejo fazer pesquisa de tópicos no site | 0 |
+| US07 | Eu como Aluno desejo fazer pesquisa de tópicos no site | 0 |
 
 ## Historias de Usuário Professor
 | Identificador | Historia | Pontuação | 

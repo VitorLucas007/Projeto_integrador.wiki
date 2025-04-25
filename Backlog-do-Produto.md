@@ -29,12 +29,11 @@
 
 ### Historias do Usuário (Aluno) - (Professor)
 
-* US01 visualizar informações sobre o curso
+* US01-US08 visualizar informações sobre o curso
 * US02 visualizar vagas de estagio/emprego
-* US03 visualizar eventos disponíveis
-* US04 visualizar eventos cursos de extensão disponíveis 
-* US08 visualizar informações sobre o curso
-* US09 visualizar eventos disponíveis 
+* US03-US09 visualizar eventos disponíveis
+* US04 visualizar cursos de extensão disponíveis 
+
 
 ### Valor Agregado
 O Aluno/Professor poderá visualizar as informações sobre o curso, vagas, eventos e cursos de extensão

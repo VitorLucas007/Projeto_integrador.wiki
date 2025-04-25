@@ -7,8 +7,8 @@ Este documento possui como finalidade a elucidação das questões a implementa�
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 
 # 2 Visão dos casos de uso
+![WhatsApp Image 2025-04-23 at 10 57 04](https://github.com/user-attachments/assets/728fa181-153f-4d64-8932-3300ede18baa)
 
-![Diagrama sem nome drawio](https://github.com/user-attachments/assets/61ee325d-d015-4a8f-874f-d849744aef21)
 
 ## 2.1 Atores de casos de uso
 | Ator | Descrição |
@@ -19,15 +19,14 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 2.2 Descrição de casos de usos
 | Casos de Uso | Descrição |
 | ----- | ------- | 
-| UC01 | Consultar informações sobre o curso |
-| UC02 | Consultar cursos de extensão |
-| UC03 | Consultar vagas de estagio/emprego |
-| UC05 | Manter vagas de estagio/emprego |
-| UC06 | Manter cursos de extensão |
-| UC07 | Cadastrar curso de extensão |
-| UC08 | Cadastrar vagas estagio/emprego |
-| UC09 | Fazer pesquisa |
-| UC10 | Fazer login |
+| UC01 | visualizar informações sobre o curso |
+| UC02 | visualizar vagas de estagio/emprego |
+| UC03 | visualizar eventos disponíveis |
+| UC04 | visualizar cursos de extensão disponíveis |
+| UC05 | Cadastrar curso de extensão |
+| UC06 | Cadastrar vagas estagio/emprego |
+| UC07 | Fazer pesquisa |
+| UC08 | Fazer login |
 
 
 # 3. Visão Lógica

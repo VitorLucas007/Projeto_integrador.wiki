@@ -59,7 +59,7 @@ A forma como se tem informações sobre o curso de TSI, deve ser de mais fácil 
 O software será usado em todos os navegadores, tendo seu uso otimizado para o Google Chrome e Firefox devido a sua performance e por ter a maior base instalada dentre os outros navegadores Web.
 
 # 3.3.Perfil dos Usuários
-### 3.4.1 Discentes - Calouros / Veteranos
+### 3.4.1 Discentes - Calouros/Veteranos
 | Representantes | Discentes |
 | --- | --- |
 | Descrição | Aluno calouro ou veterano do curso de TSI |

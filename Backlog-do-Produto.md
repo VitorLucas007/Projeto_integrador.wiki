@@ -29,10 +29,10 @@
 
 ### Histórias do Usuários - Aluno/Professor
 
-* US01-US08 visualizar informações sobre o curso
-* US02 visualizar vagas de estágio/emprego
-* US03-US09 visualizar eventos disponíveis
-* US04 visualizar cursos de extensão disponíveis 
+* US01-US08 Visualizar informações sobre o curso
+* US02 Visualizar vagas de estágio/emprego
+* US03-US09 Visualizar eventos disponíveis
+* US04 Visualizar cursos de extensão disponíveis 
 
 
 ### Valor Agregado
@@ -44,8 +44,8 @@ O Aluno/Professor poderá visualizar as informações sobre o curso, vagas, even
 
 ### Histórias do Usuário - Aluno
 
-* US05 cadastrar-se nos eventos
-* US06 cadastrar-se nos cursos de extensão
+* US05 Cadastrar-se nos eventos
+* US06 Cadastrar-se nos cursos de extensão
 
 ### Valor Agregado
 
@@ -59,8 +59,8 @@ O Aluno poderá fazer o seu cadastro nos eventos da comunidade e cursos de exten
 
 ### Histórias do Usuário - Professor
 
-* US09 cadastrar vagas de estágio/emprego
-* US010 cadastrar cursos de extensão
+* US09 Cadastrar vagas de estágio/emprego
+* US010 Cadastrar cursos de extensão
 
 ### Valor Agregado
 

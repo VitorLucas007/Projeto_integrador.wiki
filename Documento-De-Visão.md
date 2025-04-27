@@ -103,10 +103,10 @@ O aluno poderá consultar informações sobre o curso ao qual se matriculou
 ## 5.3 Consultar cursos de extensão
 O aluno poderá consultar informações sobre os cursos de extensão disponíveis 
 
-## 5.4 Consultar vagas de estagio/emprego 
+## 5.4 Consultar vagas de estágio/emprego 
 O aluno poderá consultar informações de vagas para estagio ou emprego disponibilizadas por professores 
 
-## 5.5 Manter vagas de estagio/emprego
+## 5.5 Manter vagas de estágio/emprego
 O sistema deve manter as informações das vagas de emprego e estagio 
 
 ## 5.6 Manter cursos de extensão
@@ -115,7 +115,7 @@ O sistema deve manter as informações dos cursos de extensão  disponíveis e q
 ## 5.7 Cadastrar curso de extensão
 O sistema deve permitir que professores cadastrem novos cursos de extensão, informando dados como nome do curso, descrição, carga horária, data de início, e data de término
 
-## 5.8 Cadastrar vagas estagio/emprego
+## 5.8 Cadastrar vagas estágio/emprego
 O sistema deve permitir que professores cadastrem vagas de estagio ou emprego, informando dados sobre a vaga como descrição, e-mail para 
 
 ## 5.9 Fazer pesquisa

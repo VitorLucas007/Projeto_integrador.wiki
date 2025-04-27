@@ -20,11 +20,11 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Casos de Uso | Descrição |
 | ----- | ------- | 
 | UC01 | Visualizar informações sobre o curso |
-| UC02 | Visualizar vagas de estagio/emprego |
+| UC02 | Visualizar vagas de estágio/emprego |
 | UC03 | Visualizar eventos disponíveis |
 | UC04 | Visualizar cursos de extensão disponíveis |
 | UC05 | Cadastrar curso de extensão |
-| UC06 | Cadastrar vagas estagio/emprego |
+| UC06 | Cadastrar vagas estágio/emprego |
 | UC07 | Fazer pesquisa |
 | UC08 | Fazer login |
 

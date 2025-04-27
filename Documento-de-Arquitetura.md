@@ -19,10 +19,10 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 2.2 Descrição de casos de usos
 | Casos de Uso | Descrição |
 | ----- | ------- | 
-| UC01 | visualizar informações sobre o curso |
-| UC02 | visualizar vagas de estagio/emprego |
-| UC03 | visualizar eventos disponíveis |
-| UC04 | visualizar cursos de extensão disponíveis |
+| UC01 | Visualizar informações sobre o curso |
+| UC02 | Visualizar vagas de estagio/emprego |
+| UC03 | Visualizar eventos disponíveis |
+| UC04 | Visualizar cursos de extensão disponíveis |
 | UC05 | Cadastrar curso de extensão |
 | UC06 | Cadastrar vagas estagio/emprego |
 | UC07 | Fazer pesquisa |

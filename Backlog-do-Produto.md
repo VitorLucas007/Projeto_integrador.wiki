@@ -72,7 +72,7 @@ O Professor poderá cadastrar vagas de estágios ou empregos para os alunos do c
 
 > Data de Início xx-xx-2025 Data de Fim xx-xx-2025
 
-* US07 fazer pesquisa de tópicos 
+* US07 Fazer pesquisa de tópicos 
 
 ### Valor Agregado
 Aluno poderá fazer pesquisas de tópicos disponíveis no site, facilitando um pouco a busca sobre algum tópico especifico 
@@ -83,7 +83,7 @@ Aluno poderá fazer pesquisas de tópicos disponíveis no site, facilitando um p
 
 > Data de Início xx-xx-2025 Data de Fim xx-xx-2025
 
-* US012 fazer login no sistema
+* US012 Fazer login no sistema
 
 ### Valor Agregado
 O Professor poderá fazer login no sistema

@@ -43,7 +43,7 @@ A forma como se tem informações sobre o curso de TSI, deve ser de mais fácil 
 # 2.3 Instruções de posição do produto
 | Para | O corpo de Alunos |
 | ---- | ---- |
-| O(a) | É uma aplicação web |
+| O(a) | É uma aplicação Web |
 | Que | Faz o controle de informações sobre o curso de TSI, geri eventos e cursos de extensão da comunidade de TSI e possibilita divulgação de vagas de estágios e emprego para alunos |
 | Diferente | Método usado Whatsapp e ligações para divulgações de informações |
 | Nosso produto | É uma alternativa funcional para o problema existente |

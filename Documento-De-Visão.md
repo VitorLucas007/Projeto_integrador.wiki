@@ -2,7 +2,7 @@
 
 ## 1.1 Propósito
 
-O objetivo deste documento tem por finalidade ter uma melhor visão sobre o projeto desenvolvido na disciplina projeto entregador para melhorar o acesso a informações para estudantes calouros e veteranos do curso de Tecnologia em Sistemas para Internet - Tsi, Da Universidade Estadual do Piauí - UESPI.
+O objetivo deste documento tem por finalidade ter uma melhor visão sobre o projeto desenvolvido na disciplina projeto entregador para melhorar o acesso a informações para estudantes calouros e veteranos do curso de Tecnologia em Sistemas para Internet - TSI, Universidade Estadual do Piauí - UESPI.
 
 ## 1.2 Escopo
 

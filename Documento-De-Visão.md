@@ -104,10 +104,10 @@ O aluno poderá consultar informações sobre o curso ao qual se matriculou
 O aluno poderá consultar informações sobre os cursos de extensão disponíveis 
 
 ## 5.4 Consultar vagas de estágio/emprego 
-O aluno poderá consultar informações de vagas para estagio ou emprego disponibilizadas por professores 
+O aluno poderá consultar informações de vagas para estágio ou emprego disponibilizadas por professores 
 
 ## 5.5 Manter vagas de estágio/emprego
-O sistema deve manter as informações das vagas de emprego e estagio 
+O sistema deve manter as informações das vagas de emprego e estágio 
 
 ## 5.6 Manter cursos de extensão
 O sistema deve manter as informações dos cursos de extensão  disponíveis e que já finalizaram 
@@ -116,7 +116,7 @@ O sistema deve manter as informações dos cursos de extensão  disponíveis e q
 O sistema deve permitir que professores cadastrem novos cursos de extensão, informando dados como nome do curso, descrição, carga horária, data de início, e data de término
 
 ## 5.8 Cadastrar vagas estágio/emprego
-O sistema deve permitir que professores cadastrem vagas de estagio ou emprego, informando dados sobre a vaga como descrição, e-mail para 
+O sistema deve permitir que professores cadastrem vagas de estágio ou emprego, informando dados sobre a vaga como descrição, e-mail para 
 
 ## 5.9 Fazer pesquisa
 O sistema deve permitir que alunos façam pesquisas no site (EX: pesquisa nomes de cursos de extensões finalizados ou que iram ocorrer)
@@ -144,7 +144,7 @@ O produto só aceitará publicação de conteúdos relacionados ao contexto do s
 Um dos problemas que o sistema deve solucionar, é a questão da falta de informação para os alunos, o que gera desistência e evasão universitária, na solução desse problema, o sistema deve atender o seguintes requisitos:
 | Restrição | Critério Técnico | Padrão de Qualidade |
 |-----------|------------------|---------------------|
-| O sistema não informará notas curriculares dos alunos. | Informações divulgadas devem estar disponíveis instântaneamente para os usuários em menos de 3 segundos. | As informações devem ser apresentadas e visualizadas de forma simples, fácil e natural. | 
+| O sistema não informará notas curriculares dos alunos. | Informações divulgadas devem estar disponíveis instantaneamente para os usuários em menos de 3 segundos. | As informações devem ser apresentadas e visualizadas de forma simples, fácil e natural. | 
 | Vagas que já passaram do prazo de inscrição ou não são relacionadas a área de tecnologia, não serão divulgadas. | O sistema deve carregar a listagem de vagas em menos de 2 segundos mesmo tendo muitos usuário logados simultaneamente.  | Informações divulgadas devem ser analisadas para garantir que as mesmas são verdadeiras e íntegras. |
 
 
@@ -194,7 +194,7 @@ O produto abrange vários perfis de usuários, indo de usuário comuns (Alunos),
 
 | Restrição | Critério Técnico | Padrão de Qualidade |
 |-----------|------------------|---------------------|
-| O sistema não irá ter funcionalidade de autopromoção de perfil/privilégios do usuário, esse processo poderá ser feito unicamente por um administrador do sistema. | A atualização dos dados de perfil do usuário deve ser feita de forma instantânea, garantindo que os dados sejam atualizados em até 3 segundos tanto no banco de dados quanto na sua visualização por parte do usuário. | Em relação as telas que determinado tipo usuário pode visualizar, as mesmas devem estar disponíveis para acesso de forma instântanea e natural. Ainda sobre as telas, em relação as telas que não abrangem o tipo de usuário que está logado, essas mesmas telas não devem ser apresentadas, garantindo que cada tipo de usuário tenha um ambiente separado de acordo com seu perfil. |
+| O sistema não irá ter funcionalidade de autopromoção de perfil/privilégios do usuário, esse processo poderá ser feito unicamente por um administrador do sistema. | A atualização dos dados de perfil do usuário deve ser feita de forma instantânea, garantindo que os dados sejam atualizados em até 3 segundos tanto no banco de dados quanto na sua visualização por parte do usuário. | Em relação as telas que determinado tipo usuário pode visualizar, as mesmas devem estar disponíveis para acesso de forma instantânea e natural. Ainda sobre as telas, em relação as telas que não abrangem o tipo de usuário que está logado, essas mesmas telas não devem ser apresentadas, garantindo que cada tipo de usuário tenha um ambiente separado de acordo com seu perfil. |
 
 
 ## 7.1 - Capacidades de uso de acordo com o tipo de Usuário
@@ -202,7 +202,7 @@ Como falado no tópico acima, cada usuário tem um tipo, e cada tipo tem as suas
 
 | Restrição | Critério Técnico | Padrão de Qualidade |
 |-----------|------------------|---------------------|
-| O sistema não verificará a exclusão de perfis comuns(Alunos e Professores), ou seja, usuários desses tipos poderão excluir suas contas a qualquer momento. | Mesmo tendo diferentes tipos de usuários interagindo ao mesmo tempo com o sistema em instâncias diferentes do mesmo, o sistema não deve ter seu desempenho degragando-se e deve garantir um tempo de resposta máximo de 3 segundos. | Tendo em vista que cada tipo de usuário possuirá uma interface personalizada em relação a página inicial, o sistema deve garantir que essa interface seja feita de forma que esteja atrelada ao tipo de usuário, proporcionando um experiência personalizada.|
+| O sistema não verificará a exclusão de perfis comuns(Alunos e Professores), ou seja, usuários desses tipos poderão excluir suas contas a qualquer momento. | Mesmo tendo diferentes tipos de usuários interagindo ao mesmo tempo com o sistema em instâncias diferentes do mesmo, o sistema não deve ter seu desempenho degragado e deve garantir um tempo de resposta máximo de 3 segundos. | Tendo em vista que cada tipo de usuário possuirá uma interface personalizada em relação a página inicial, o sistema deve garantir que essa interface seja feita de forma que esteja atrelada ao tipo de usuário, proporcionando um experiência personalizada.|
 
 
 

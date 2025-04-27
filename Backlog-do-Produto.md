@@ -1,36 +1,36 @@
-# Historias do Usuário
+# Histórias do Usuário
 
-## Historia de Usuário Aluno
+## Histórias de Usuário - Aluno
 
-| Identificador | Historia | Pontuação | 
+| Identificador | História | Pontuação | 
 | ----- | ----- | ------ |
 | US01 | Eu como Aluno desejo visualizar informações sobre o curso | 0 | 
-| US02 | Eu como Aluno desejo visualizar vagas de estagio/emprego | 0 |
+| US02 | Eu como Aluno desejo visualizar vagas de estágio/emprego | 0 |
 | US03 | Eu como Aluno desejo visualizar eventos disponíveis | 0 |
 | US04 | Eu como Aluno desejo visualizar cursos de extensão disponíveis | 0 | 
 | US05 | Eu como Aluno desejo me cadastrar nos eventos | 0 |
 | US06 | Eu como Aluno desejo me cadastrar nos cursos de extensão | 0 |
 | US07 | Eu como Aluno desejo fazer pesquisa de tópicos no site | 0 |
 
-## Historias de Usuário Professor
-| Identificador | Historia | Pontuação | 
+## Histórias de Usuário - Professor
+| Identificador | História | Pontuação | 
 | ----- | ----- | ------ |
 | US08 | Eu como Professor desejo visualizar informações do curso | 0 |
 | US09 | Eu como Professor desejo visualizar eventos disponíveis | 0 |
-| US10 | Eu como Professor desejo cadastrar vagas de estagio/emprego | 0 |
+| US10 | Eu como Professor desejo cadastrar vagas de estágio/emprego | 0 |
 | US11 | Eu como Professor desejo cadastrar cursos de extensão | 0 |
 | US12 | Eu como Professor desejo fazer login no sistema | 0 |
 
-# Planejamento das versões
+# Planejamento das Versões
 
-## Versão 01 - Construção da parte de visualização de Informações, vagas e eventos (Front-End)
+## Versão 01 - Construção da parte de visualização de informações, vagas e eventos (Front-End)
 
-> Data de Inicio xx-xx-2025 Data de Fim xx-xx-2025
+> Data de Início xx-xx-2025 Data de Fim xx-xx-2025
 
-### Historias do Usuário (Aluno) - (Professor)
+### Histórias do Usuários - Aluno/Professor
 
 * US01-US08 visualizar informações sobre o curso
-* US02 visualizar vagas de estagio/emprego
+* US02 visualizar vagas de estágio/emprego
 * US03-US09 visualizar eventos disponíveis
 * US04 visualizar cursos de extensão disponíveis 
 
@@ -38,11 +38,11 @@
 ### Valor Agregado
 O Aluno/Professor poderá visualizar as informações sobre o curso, vagas, eventos e cursos de extensão
 
-## Versão 02 - Construção da parte de Formulários de cadastro nos eventos e cursos de extensão
+## Versão 02 - Construção da parte de formulários de cadastro nos eventos e cursos de extensão
 
-> Data de Inicio xx-xx-2025 Data de Fim xx-xx-2025
+> Data de Início xx-xx-2025 Data de Fim xx-xx-2025
 
-### Historias do Usuário (Aluno)
+### Histórias do Usuário - Aluno
 
 * US05 cadastrar-se nos eventos
 * US06 cadastrar-se nos cursos de extensão
@@ -51,37 +51,37 @@ O Aluno/Professor poderá visualizar as informações sobre o curso, vagas, even
 
 O Aluno poderá fazer o seu cadastro nos eventos da comunidade e cursos de extensão
 
-### Historias do Usuário (Professor)
+### Histórias do Usuário - Professor
 
-## Versão 03 - Construção dos formulários para cadastro de Cursos de extensão e vagas/empregos para alunos
+## Versão 03 - Construção dos formulários para cadastro de cursos de extensão e vagas/empregos para alunos
 
-> Data de Inicio xx-xx-2025 Data de Fim xx-xx-2025
+> Data de Início xx-xx-2025 Data de Fim xx-xx-2025
 
-### Historias do Usuário (Professor)
+### Histórias do Usuário - Professor
 
-* US09 cadastrar vagas de estagio/emprego
+* US09 cadastrar vagas de estágio/emprego
 * US010 cadastrar cursos de extensão
 
 ### Valor Agregado
 
-O Professor poderá cadastrar vagas de estágios ou empregos para os alunos do curso de Tsi, assim como cursos de extensão para ampliar conhecimento dos alunos
+O Professor poderá cadastrar vagas de estágios ou empregos para os alunos do curso de TSI, assim como cursos de extensão para ampliar conhecimento dos alunos
 
-### Historia do Usuário (Aluno)
+### História do Usuário - Aluno
 
 ## Versão 04 - Implementação da função de pesquisa
 
-> Data de Inicio xx-xx-2025 Data de Fim xx-xx-2025
+> Data de Início xx-xx-2025 Data de Fim xx-xx-2025
 
 * US07 fazer pesquisa de tópicos 
 
 ### Valor Agregado
 Aluno poderá fazer pesquisas de tópicos disponíveis no site, facilitando um pouco a busca sobre algum tópico especifico 
 
-### Historia do Usuário (Professor)
+### História do Usuário - Professor
 
-## Versão 05 - Implementação de Login para Professor
+## Versão 05 - Implementação de login para Professor
 
-> Data de Inicio xx-xx-2025 Data de Fim xx-xx-2025
+> Data de Início xx-xx-2025 Data de Fim xx-xx-2025
 
 * US012 fazer login no sistema
 

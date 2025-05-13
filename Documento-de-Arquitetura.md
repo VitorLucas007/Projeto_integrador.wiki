@@ -30,3 +30,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 
 # 3. Visão Lógica
+
+## 3.1 Diagrama Entidade Relacionamento (Diagrama ER)
+
+![ERDDiagram_projeto_integrador](https://github.com/user-attachments/assets/e3ac0664-a9c5-40b9-aca7-aadc1a81ae2c)

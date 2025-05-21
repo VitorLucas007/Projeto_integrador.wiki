@@ -10,7 +10,7 @@ O Projeto é running example da disciplina de Projeto Integrador 1 e 2.
 | Vitor Emanuel | - | vitor.emanuelsilva2004@gmail.com | [Viroshi](https://github.com/Viroshi) |
 | Luis Felipe | - | luisfelipecontato08@gmail.com | [luisfl04](https://github.com/luisfl04) |
 | Guilherme | - | guilhrmriber@gmail.com | [Pytuna](https://github.com/Pytuna) |
-| Márcio | - | - | [Marcio-Robert](https://github.com/Marcio-Robert) |
+| Márcio | - | marciosousa066robert@gmail.com | [Marcio-Robert](https://github.com/Marcio-Robert) |
 | João Victor | - | - | [JVictorFreitasM](https://github.com/JVictorFreitasM) |
 | Gilvan | - | ggfilho01@gmail.com |[ gsgfilho04](https://github.com/gsgfilho04) |
 

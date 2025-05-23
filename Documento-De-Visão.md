@@ -121,7 +121,7 @@ O sistema deve permitir que professores cadastrem vagas de estágio ou emprego, 
 ## 5.9 Fazer pesquisa
 O sistema deve permitir que alunos façam pesquisas no site (EX: pesquisa nomes de cursos de extensões finalizados ou que iram ocorrer)
 
-## 6 Fazer login
+## 5.10 Fazer login
 O sistema deve permitir que um professor faça login para realizar algumas funções no sistema
 
 ## 6.1 Requisitos não funcionais

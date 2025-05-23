@@ -36,5 +36,6 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ![ERDDiagram_projeto_integrador](https://github.com/user-attachments/assets/e3ac0664-a9c5-40b9-aca7-aadc1a81ae2c)
 
 ## 3.2 Diagrama de Classes
+![DiagramaDeClasses](https://github.com/user-attachments/assets/fdeabad7-92fb-4736-889c-048680eeb5ea)
 
 ## 3.3 Diagrama de Sequência 

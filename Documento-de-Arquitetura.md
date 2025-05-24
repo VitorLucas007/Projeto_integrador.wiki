@@ -33,7 +33,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 ## 3.1 Diagrama Entidade Relacionamento (Diagrama ER)
 
-![ERDDiagram_projeto_integrador](https://github.com/user-attachments/assets/e3ac0664-a9c5-40b9-aca7-aadc1a81ae2c)
+![ERDDiagram1](https://github.com/user-attachments/assets/425d11cf-60f8-44e1-888f-87da1dc0222c)
 
 ## 3.2 Diagrama de Classes
 ![DiagramaDeClasses](https://github.com/user-attachments/assets/fdeabad7-92fb-4736-889c-048680eeb5ea)

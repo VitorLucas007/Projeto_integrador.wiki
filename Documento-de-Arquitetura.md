@@ -38,4 +38,12 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 3.2 Diagrama de Classes
 ![DiagramaDeClasses](https://github.com/user-attachments/assets/fdeabad7-92fb-4736-889c-048680eeb5ea)
 
-## 3.3 Diagrama de Sequência 
+## 3.3 Diagrama de Sequência:
+### Interações em relação ao objeto Aluno:
+![diagrama_sequencia drawio](https://github.com/user-attachments/assets/68f8ec57-b199-436c-8580-5f3e20cfe67f)
+
+### Interações em relação ao objeto Professor:
+![Foto de Luis Felipe](https://github.com/user-attachments/assets/4032d385-2723-4f16-8060-982ae40ceb33)
+
+
+
